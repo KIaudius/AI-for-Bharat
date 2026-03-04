@@ -1,0 +1,34 @@
+{
+  "venvPath": ".",
+  "venv": ".venv",
+  "pythonVersion": "3.9",
+  "pythonPlatform": "Darwin",
+  "include": [
+    "agent",
+    "api",
+    "schemas",
+    "services",
+    "ui",
+    "tests",
+    "scripts",
+    "infrastructure"
+  ],
+  "exclude": [
+    ".venv",
+    "**/__pycache__",
+    "infrastructure/cdk.out"
+  ],
+  "extraPaths": [
+    "."
+  ],
+  "reportMissingImports": "warning",
+  "reportMissingTypeStubs": "none",
+  "reportOptionalMemberAccess": "none",
+  "reportGeneralTypeIssues": "warning",
+  "reportArgumentType": "warning",
+  "reportCallIssue": "warning",
+  "reportReturnType": "warning",
+  "reportAttributeAccessIssue": "warning",
+  "reportTypedDictNotRequiredAccess": "none",
+  "typeCheckingMode": "basic"
+}

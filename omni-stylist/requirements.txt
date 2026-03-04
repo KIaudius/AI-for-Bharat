@@ -1,0 +1,38 @@
+# API framework
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+python-multipart>=0.0.18
+
+# Data validation
+pydantic>=2.10.0
+pydantic-settings>=2.7.0
+
+# UI
+streamlit>=1.40.0
+pillow>=11.0.0
+
+# Agentic framework
+langgraph>=0.2.0
+langchain>=0.3.0
+langchain-core>=0.3.0
+langchain-aws>=0.2.0
+langchain-openai>=0.3.0
+
+# AWS SDK
+boto3>=1.35.0
+
+# HTTP client
+httpx>=0.28.0
+
+# Numerical
+numpy>=2.0.0
+
+# Testing
+pytest>=8.3.0
+pytest-asyncio>=0.24.0
+pytest-playwright>=0.6.0
+playwright>=1.49.0
+
+# Infrastructure (CDK)
+aws-cdk-lib>=2.170.0
+constructs>=10.4.0

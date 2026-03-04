@@ -1,3 +1,10 @@
 {
-    "kiroAgent.configureMCP": "Disabled"
+    "kiroAgent.configureMCP": "Disabled",
+    "python.defaultInterpreterPath": "${workspaceFolder}/omni-stylist/.venv/bin/python",
+    "python.analysis.extraPaths": [
+        "${workspaceFolder}/omni-stylist"
+    ],
+    "python.autoComplete.extraPaths": [
+        "${workspaceFolder}/omni-stylist"
+    ]
 }
